@@ -1,0 +1,17 @@
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.LoginForm.resources
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.MainMDI.resources
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.Properties.Resources.resources
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.RegisterForm.resources
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.SearchBillForm.resources
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.SettingsForm.resources
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.csproj.GenerateResource.Cache
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.exe
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.pdb
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.exe
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.pdb
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.exe.config
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.RecordForm.resources
+F:\SRP 2025-26\HospitalSystem\HospitalSystem\bin\Debug\HospitalSystem.exe.config
+F:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.exe
+F:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.pdb
+E:\SRP 2025-26\HospitalSystem\HospitalSystem\obj\x86\Debug\HospitalSystem.csprojResolveAssemblyReference.cache
